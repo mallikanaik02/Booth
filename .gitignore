@@ -1,0 +1,19 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+# macOS
+.DS_Store
+# Android/IDE
+.idea/
+.gradle/
+build/
+local.properties
+# iOS/IDE
+*.xcworkspace/
+xcuserdata/
+Pods/
+# VS Code
+.vscode/

@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "photobooth-app",
+    "slug": "photobooth-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Photo Booth to access your camera."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Photo Booth to save photos to your gallery.",
+          "savePhotosPermission": "Allow Photo Booth to save photos to your gallery."
+        }
+      ]
+    ]
+  }
+}
